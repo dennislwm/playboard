@@ -1,5 +1,27 @@
 [
   {
+    "href": "https://github.com/apple/container",
+    "description": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. · GitHub",
+    "extended": "",
+    "meta": "6c185b9c424a6b7fb22ba83c7c256da7",
+    "hash": "f6b90900bc490ff5880dd59cbfbeec26",
+    "time": "2026-11-29T12:47:49Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
+    "href": "https://quint.sh/",
+    "description": "Quint: stay in command by understanding what matters",
+    "extended": "",
+    "meta": "a6713d08d531daba477ea42c27eb0f3d",
+    "hash": "ec3addbecdb61acba52f9a30447df60e",
+    "time": "2026-11-29T12:47:14Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "chatbot"
+  },
+  {
     "href": "https://unkernel.dev/",
     "description": "▶︎ unkernel",
     "extended": "",
