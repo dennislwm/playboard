@@ -1,5 +1,16 @@
 [
   {
+    "href": "https://github.com/data-privacy-stack/presidio/",
+    "description": "GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines. · GitHub",
+    "extended": "",
+    "meta": "962dad98cc612e9fa5deb5631a2dc585",
+    "hash": "f7f881c4437a1799e69ed8173ddf1195",
+    "time": "2026-11-30T12:20:49Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/apple/container",
     "description": "GitHub - apple/container: A tool for creating and running Linux containers using lightweight virtual machines on a Mac. It is written in Swift, and optimized for Apple silicon. · GitHub",
     "extended": "",
