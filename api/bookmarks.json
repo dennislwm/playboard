@@ -1,5 +1,16 @@
 [
   {
+    "href": "https://github.com/zzet/gortex",
+    "description": "GitHub - zzet/gortex: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cut...",
+    "extended": "",
+    "meta": "75bcf5b0fe035f810915f6609a44b95c",
+    "hash": "6df32ddbdad19256a9e692b71d088ee7",
+    "time": "2026-12-01T10:37:57Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/data-privacy-stack/presidio/",
     "description": "GitHub - data-privacy-stack/presidio: An open-source framework for detecting, redacting, masking, and anonymizing sensitive data (PII) across text, images, and structured data. Supports NLP, pattern matching, and customizable pipelines. · GitHub",
     "extended": "",
