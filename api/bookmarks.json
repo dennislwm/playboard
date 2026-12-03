@@ -1,5 +1,16 @@
 [
   {
+    "href": "https://github.com/alenissacsam-2/keepfold",
+    "description": "GitHub - alenissacsam-2/keepfold: One memory for all your AI apps, on your own computer. Claude, Cursor, Codex, Gemini CLI and other MCP apps read and add to plain Markdown notes in a folder you pick. Local Chat and study tools. Windows, macOS and Ubun...",
+    "extended": "",
+    "meta": "26fd9a2a50a87b05a782162a4a26cca2",
+    "hash": "13fd42d3cb1db8f54a8f273725dfa94b",
+    "time": "2026-12-02T12:00:57Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/zzet/gortex",
     "description": "GitHub - zzet/gortex: High-performance code-intelligence engine for AI agents and IDE, supports 257 languages, multi repositories, based on graph, with access via CLI, MCP Server, and API. AI coding agents teammate - expose only needed information, cut...",
     "extended": "",
