@@ -1,5 +1,49 @@
 [
   {
+    "href": "https://workerd.dev/",
+    "description": "workerd — Self-hosted Distributed Durable Objects",
+    "extended": "",
+    "meta": "6b920143fd40c28030aca270269f1161",
+    "hash": "87280b365e6d82e80254052f62cf8f69",
+    "time": "2026-12-04T02:11:12Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
+    "href": "https://github.com/fzakaria/tabc?ref=console.dev",
+    "description": "GitHub - fzakaria/tabc at console.dev · GitHub",
+    "extended": "",
+    "meta": "ac22e71f6d1362a75052825d2b3867be",
+    "hash": "b19ee14cf230722db8379270f8b615e8",
+    "time": "2026-12-04T02:09:36Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
+    "href": "https://www.superlogical.com/rex/download",
+    "description": "Download — Rex",
+    "extended": "",
+    "meta": "ccedd8c66c0b9512ab4385edddc58ed4",
+    "hash": "4dbda67419e61eb8760e75277f953578",
+    "time": "2026-12-04T02:00:27Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
+    "href": "https://removesilence.app/",
+    "description": "Silence Remover: Remove Silence from Video Free, No Upload",
+    "extended": "",
+    "meta": "8dadb0085c43928d354ab83b83506d97",
+    "hash": "ec34f000b4221b48a63d5cf0da1b0698",
+    "time": "2026-12-04T01:55:54Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/alenissacsam-2/keepfold",
     "description": "GitHub - alenissacsam-2/keepfold: One memory for all your AI apps, on your own computer. Claude, Cursor, Codex, Gemini CLI and other MCP apps read and add to plain Markdown notes in a folder you pick. Local Chat and study tools. Windows, macOS and Ubun...",
     "extended": "",
@@ -69,7 +113,7 @@
     "href": "https://github.com/datadog-labs/ephyra",
     "description": "GitHub - datadog-labs/ephyra: A property-based testing library for the LLM era · GitHub",
     "extended": "",
-    "meta": "bd35639fca7fe08783d922606b2fe908",
+    "meta": "ed05c92cfa6b2f98db1ac7bf58a04fd9",
     "hash": "390a04561ea4907a8679a60ec8d63459",
     "time": "2026-11-27T11:27:22Z",
     "shared": "no",
