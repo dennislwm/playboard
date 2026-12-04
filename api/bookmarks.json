@@ -1,5 +1,16 @@
 [
   {
+    "href": "https://github.com/fzakaria/tabernetes",
+    "description": "GitHub - fzakaria/tabernetes: A Kubernetes cluster whose nodes are browser tabs · GitHub",
+    "extended": "",
+    "meta": "dcc1eeed368c6e0f6e9aea6a437f4da9",
+    "hash": "483462a79859894949757a1640362079",
+    "time": "2026-12-04T12:08:33Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://workerd.dev/",
     "description": "workerd — Self-hosted Distributed Durable Objects",
     "extended": "",
