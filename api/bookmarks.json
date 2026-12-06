@@ -1,5 +1,16 @@
 [
   {
+    "href": "https://github.com/microsoft/FreeHand",
+    "description": "GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude C...",
+    "extended": "",
+    "meta": "a169f32bcd1df56b70f41cc141ca72b7",
+    "hash": "df7cfbec5cca5ab03bc72670e2f4317d",
+    "time": "2026-12-06T02:57:00Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/fzakaria/tabernetes",
     "description": "GitHub - fzakaria/tabernetes: A Kubernetes cluster whose nodes are browser tabs · GitHub",
     "extended": "",
