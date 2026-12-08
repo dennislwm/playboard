@@ -1,9 +1,31 @@
 [
   {
+    "href": "https://github.com/RinDig/icm-architect",
+    "description": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one · GitHub",
+    "extended": "",
+    "meta": "c65939a2bd92f2b15c890a75841777c8",
+    "hash": "bb8d66ca1238326eddd86440d245f4b0",
+    "time": "2026-12-07T10:14:34Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
+    "href": "https://github.com/weavon/weavon",
+    "description": "GitHub - weavon/weavon: Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly. · GitHub",
+    "extended": "",
+    "meta": "7bbe07ab88ef2d742bef9d31a9ced792",
+    "hash": "423f31735d7901918535752b6ef5ae4e",
+    "time": "2026-12-07T09:59:17Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "github"
+  },
+  {
     "href": "https://github.com/microsoft/FreeHand",
     "description": "GitHub - microsoft/FreeHand: Freehand is an agent harness that leaves the decisions to the model: a ~200-word prompt, one bash tool, a context the model edits itself, and a meter for context, cost and time. With frontier models it beats Codex, Claude C...",
     "extended": "",
-    "meta": "a169f32bcd1df56b70f41cc141ca72b7",
+    "meta": "abcdbb5e5a5326b837cd375ce5a4fd8b",
     "hash": "df7cfbec5cca5ab03bc72670e2f4317d",
     "time": "2026-12-06T02:57:00Z",
     "shared": "no",
