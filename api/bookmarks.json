@@ -1,5 +1,38 @@
 [
   {
+    "href": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
+    "description": "Build a Local Family Medical Companion (MedGemma 2)",
+    "extended": "",
+    "meta": "ca27907028155355c354db0eac7a3301",
+    "hash": "33d76b17dd6d76456d0a27dbd04cd704",
+    "time": "2026-12-09T12:05:43Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "chatbot"
+  },
+  {
+    "href": "https://refactoringenglish.com/blog/tech-stack-first-book/",
+    "description": "The Tech Stack for My First Book · Refactoring English",
+    "extended": "",
+    "meta": "5205a35f89d40cbbc93554a5cf35d894",
+    "hash": "760c3b318fdcfa19ebdd753807e9b348",
+    "time": "2026-12-09T12:03:54Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "productivity"
+  },
+  {
+    "href": "https://aws.amazon.com/blogs/architecture/the-istanbul-bridge-pattern-aws-local-zones-as-a-pii-firewall-for-generative-ai/",
+    "description": "The Istanbul Bridge Pattern: AWS Local Zones as a PII firewall for generative AI | AWS Architecture Blog",
+    "extended": "",
+    "meta": "25f5b278a2ae8a9e818059c905ac17de",
+    "hash": "af2b909d51cdf1a56cda057403e12f00",
+    "time": "2026-12-09T11:54:06Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "aws"
+  },
+  {
     "href": "https://github.com/RinDig/icm-architect",
     "description": "GitHub - RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one · GitHub",
     "extended": "",
