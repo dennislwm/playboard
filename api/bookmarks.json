@@ -1,5 +1,27 @@
 [
   {
+    "href": "https://simonroses.com/2026/12/the-model-doesnt-decide-permissions-and-policy-for-ai-agents/",
+    "description": "The Model Doesn't Decide: Permissions and Policy for AI Agents | Simon Roses Femerling",
+    "extended": "",
+    "meta": "257d6b39e949c5c04e86e167f6c26ec2",
+    "hash": "67644b105bc77d378d34050ff310f572",
+    "time": "2026-12-11T11:57:08Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "chatbot"
+  },
+  {
+    "href": "https://offbyone.ink/posts/helm-vs-kustomize",
+    "description": "Helm vs Kustomize: Which One to Use, With Real Use Cases · offbyone",
+    "extended": "",
+    "meta": "b6b8c23969f50370dd555d42493fbc7e",
+    "hash": "f1af90f6cc57d6bdbc2abf7b14d6f26e",
+    "time": "2026-12-11T02:45:35Z",
+    "shared": "no",
+    "toread": "no",
+    "tags": "kubernetes"
+  },
+  {
     "href": "https://ashutoshai.com/showcase/guides/local-family-medical-companion",
     "description": "Build a Local Family Medical Companion (MedGemma 2)",
     "extended": "",
